@@ -1,10 +1,10 @@
 # Negative correlation at large fugacity in random spanning forests
 
 Lean 4 and Mathlib formalization of the three main theorems, and the other
-numbered results, of the manuscript *Negative correlation at large fugacity in
-random spanning forests* (third revision, SHA-256
-`f5594197ef08c7679dae6813f29f41dd56960bcf8687f0622e05bc06601fdde6`) by Igor
-Kortchemski. Let G be a finite loopless multigraph whose parallel edges are
+numbered results, of the Hexagon preprint [hexagon:2612.02155](https://hexagonmath.org/2612.02155), *Negative
+correlation at large fugacity in random spanning forests*, by Igor Kortchemski
+(manuscript source SHA-256
+`f5594197ef08c7679dae6813f29f41dd56960bcf8687f0622e05bc06601fdde6`). Let G be a finite loopless multigraph whose parallel edges are
 distinguished, with positive edge weights w. At fugacity λ > 0, a spanning
 forest F (an acyclic set of edges, possibly empty) has probability
 proportional to λ^|F| times the product of the weights of its edges, and
@@ -95,7 +95,7 @@ checks the proofs, and registration in a registry is not peer review.
 ## License and citation
 
 The Lean sources are licensed under [Apache-2.0](LICENSE); the license does not
-cover the manuscript. Cite the manuscript for the mathematics and this
+cover the manuscript. Cite the Hexagon preprint hexagon:2612.02155 for the mathematics and this
 repository, by commit, for the Lean development: see
 [CITATION.cff](CITATION.cff). The maintainer is Igor Kortchemski; please open an
 issue or a pull request on GitHub for questions or corrections.

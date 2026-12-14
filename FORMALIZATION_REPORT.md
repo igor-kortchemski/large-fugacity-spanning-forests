@@ -10,7 +10,7 @@ and the substantive differences between the written and the formal statements.
   (14 December 2026), SHA-256
   `f5594197ef08c7679dae6813f29f41dd56960bcf8687f0622e05bc06601fdde6`. The
   manuscript is by Igor Kortchemski; it was written by ChatGPT under his
-  direction. It is not yet deposited in any archive, so it has no identifier,
+  direction. It is deposited on Hexagon as [hexagon:2612.02155](https://hexagonmath.org/2612.02155),
   and it is not redistributed in this repository.
 - **Declared scope:** every numbered result: Theorems 1.1, 1.2 and 1.3,
   Lemmas 2.1, 3.1, 4.1, 5.1, 6.1, 6.2 and 6.3, Proposition 4.2, Examples 2.2

@@ -36,11 +36,13 @@ classification:
 sources:
   - title: Negative correlation at large fugacity in random spanning forests
     authors: [Igor Kortchemski]
-    type: manuscript
+    id: https://hexagonmath.org/2612.02155
+    type: preprint
     location: Theorems 1.1, 1.2, 1.3 and all numbered results
     relationship: formalizes
     note: >-
-      Third revision of the manuscript large_fugacity.tex, 14 December 2026,
+      Hexagon preprint hexagon:2612.02155. Third revision of the manuscript
+      large_fugacity.tex, 14 December 2026,
       SHA-256 f5594197ef08c7679dae6813f29f41dd56960bcf8687f0622e05bc06601fdde6.
       The manuscript was written by ChatGPT under the direction of Igor
       Kortchemski, who is its author of record. It is not redistributed in
