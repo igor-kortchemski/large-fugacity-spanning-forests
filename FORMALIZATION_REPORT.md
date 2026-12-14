@@ -198,9 +198,13 @@ Results:
   the three theorems, with the permitted axioms `propext`, `Classical.choice`
   and `Quot.sound`.
 - The declaration anchor check passes.
-- Comparator's Bubblewrap sandbox was not available on the build machine, so
-  Comparator did not run sandboxed.
-- No GitHub CI run or Palomar preflight is recorded.
+- On a fresh clone with public dependencies, Comparator ran without its
+  Bubblewrap sandbox and accepted the three theorems with Lean's default and
+  paranoid kernels and NanoDa.
+- The GitHub CI (`.github/workflows/lean.yml`) passed at commit `3a049c9`:
+  the builds above and `lake comparator` in its Bubblewrap sandbox, accepted
+  by NanoDa and Lean's default kernel.
+- No Palomar preflight is recorded.
 - Finite arithmetic cross-checks of the layered-network formulas on 2 to 9
   vertices were run during development with exact enumeration; they are
   regression tests and not part of the proof.
