@@ -8,7 +8,7 @@ and the substantive differences between the written and the formal statements.
 - **Paper and version:** *Negative correlation at large fugacity in random
   spanning forests*, third revision of the manuscript `large_fugacity.tex`
   (14 December 2026), SHA-256
-  `6fbf8791ce85ee7e7d5467cefa6d68ca41bc1ed70493d704c7f65e472c756f18`. The
+  `713f61f92d798dc04d75ac1c037f59da4111056c94523d4e38962f69ea0f0a1e`. The
   manuscript is by Igor Kortchemski; it was written by ChatGPT under his
   direction. It is not yet deposited in any archive, so it has no identifier,
   and it is not redistributed in this repository.
