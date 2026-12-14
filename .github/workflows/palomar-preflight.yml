@@ -13,9 +13,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: igor-kortchemski/large-fugacity-spanning-forests
-      commit: '5bd88c3880c41a92373c2be3892d1d38e28e4686'
+      commit: 'f342c67e4742727f5d09ea941d9eff7216b51d15'
       pipeline_commit: 'e54accd4d2753bddebc7a485cad6f6ca73ec6df5'
-      request_id: 'rxi7g7t32cqx'
+      request_id: 'gid1ul3ksh8z'
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
