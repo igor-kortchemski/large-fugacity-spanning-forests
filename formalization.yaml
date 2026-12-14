@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Negative correlation at large fugacity in random spanning forests
+  description: >-
+    Lean 4 formalization of the three main theorems and the other numbered
+    results of the manuscript. G is a finite loopless multigraph with
+    individually labelled edges and positive weights w; a spanning forest F
+    has probability proportional to the fugacity λ to the power |F| times the
+    product of its edge weights, and X_e indicates that the edge e is in F.
+    A cycle is a minimal set of edges that is not a forest, so two parallel
+    edges form a cycle. Theorem 1.1: for distinct edges e, f on no common
+    cycle, Cov(X_e, X_f) = 0 at every λ > 0; there is a threshold L ≥ 0,
+    depending on G and w only, such that for every λ > L and all distinct
+    e, f, Cov(X_e, X_f) ≤ 0, strictly if and only if e and f lie on a
+    common cycle. Theorem 1.2: for distinct e, f on a common cycle there are
+    integers m, d ≥ 0 and c > 0 with Cov(X_e, X_f) = -c λ^(-m) + O(λ^(-m-1))
+    as λ → ∞, where d is the least number of edges connecting an endpoint of
+    e to an endpoint of f, m ≤ d, and 2d + 2 is at most the number of
+    vertices of the block containing e and f; for every block order n ≥ 2
+    there is a unit-weight example with distance and exponent both equal to
+    ⌊n/2⌋ - 1. Theorem 1.3: for every integer g ≥ 3 and every set
+    Λ ⊂ (0, ∞) unbounded above, the following are equivalent: all finite
+    loopless multigraphs with all positive weights have nonpositive
+    covariance for every pair of distinct edges; and, for every t ∈ Λ, all
+    simple, cubic, bipartite, 3-vertex-connected graphs with at least 4
+    vertices and every cycle of at least g edges have nonpositive covariance
+    for every pair of distinct edges at constant weight t. The numbered
+    lemmas, propositions, examples and corollaries of the manuscript are also
+    formalized.
+  authors: [Igor Kortchemski]
+  responsible_maintainers: [Igor Kortchemski]
+  license: Apache-2.0
+classification:
+  msc2020: ['05C05', '60C05', '82B20', '05C31']
+sources:
+  - title: Negative correlation at large fugacity in random spanning forests
+    authors: [Igor Kortchemski]
+    type: manuscript
+    location: Theorems 1.1, 1.2, 1.3 and all numbered results
+    relationship: formalizes
+    note: >-
+      Third revision of the manuscript large_fugacity.tex, 14 December 2026,
+      SHA-256 6fbf8791ce85ee7e7d5467cefa6d68ca41bc1ed70493d704c7f65e472c756f18.
+      The manuscript was written by ChatGPT under the direction of Igor
+      Kortchemski, who is its author of record. It is not redistributed in
+      this repository and is not covered by the code license.
+related_formalizations:
+  - id: https://github.com/igor-kortchemski/forest-correlations
+    relationship: builds-on
+    note: >-
+      Formalization of the Hexagon preprint hexagon:2612.02026v1 (Apache-2.0),
+      a Lake git dependency (no vendored copy) pinned at commit
+      44cb4121aca1031932982aed7d6b3426ac37c440, whose model ForestCorrelations
+      supplies networks, forests, connectivity and weighted masses.
+status:
+  scope: >-
+    Theorems 1.1, 1.2 and 1.3, the other numbered results (Lemmas 2.1,
+    3.1, 4.1, 5.1, 6.1, 6.2, 6.3; Proposition 4.2; Examples 2.2, 5.2;
+    Corollaries 5.3, 5.4) and the displayed identities (eq:grades),
+    (eq:implication) and (eq:phi) are proved; FORMALIZATION_REPORT.md maps
+    each to its declarations. The literature remarks, the discussion of the main ideas and
+    the figures of the manuscript are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: LargeFugacity.largeFugacity
+      file: LargeFugacity/MainTheorems.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: LargeFugacity.decayOrder
+      file: LargeFugacity/MainTheorems.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: LargeFugacity.cubicEquivalence
+      file: LargeFugacity/MainTheorems.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [Claude Opus, Claude Sonnet, GPT-6.2 Sol, GPT-6 Luna, Kimi K3.1 Pro, GPT-6.3 Astra, Gemini Carbon]
+      framework: Claude Code coordination, Lean proofs by Codex and Open Math OS workers, blind statement reviews
+      tool_setup: Lean 4.35.0 with the Mathlib revision in lake-manifest.json and the forest-correlations library
+      prompting_notes: >-
+        Claude Opus and Sonnet coordinated the campaign and audited results.
+        GPT-6.2 Sol and GPT-6 Luna (through Codex) and Kimi K3.1 Pro wrote the
+        Lean proofs as bounded tasks. GPT-6.3 Astra and Gemini Carbon
+        reviewed statements blind. The manuscript was written by ChatGPT.
+  notes: Igor Kortchemski directed the manuscript and the formalization.
+fidelity:
+  divergences: >-
+    Lemma 5.1 keeps zero charges, which the manuscript discards, and states
+    Φ in covariance form; Lemma 2.1 and Lemma 5.1 carry the extra hypotheses
+    e ≠ f and, for the support growth, that deleting any vertex leaves the
+    network connected. Lemma 3.1 is proved for real z > 0, in both
+    orientations of the edge f, with polynomial forms as well. Proposition
+    4.2 is proved as polynomial divisibility. Corollary 5.3 anchors at the
+    source of e. In the layered networks the Lean k is the manuscript k minus
+    one. See FORMALIZATION_REPORT.md.
+review:
+  status: agent-reviewed
+  reviewers: [Gemini Carbon, GPT-6.3 Astra, Claude Sonnet]
+  notes: >-
+    Gemini Carbon reviewed the statements of Theorems 1.1, 1.2 and 1.3 blind;
+    a blind read-back by Claude Sonnet was compared with the manuscript and
+    Claude Sonnet audited them; Igor Kortchemski approved them on 14 December
+    2026. The statements of Lemmas 2.1, 3.1 and 5.1, Example 5.2 and
+    Corollaries 5.3 and 5.4 were audited by Claude Sonnet, several also
+    reviewed blind by GPT-6.3 Astra, and approved by him. The other numbered
+    statements were audited by Claude Sonnet. At the development commit
+    a2d148511056c01e9fa8440e0a28edf6d1aca433 the library built with warnings
+    as errors and the axiom reports of the main statements showed only
+    propext, Classical.choice and Quot.sound. A fresh-clone build of the
+    publication candidate is not recorded. No human has read
+    the proofs line by line and the manuscript has not been refereed.
+alignment:
+  namespace: LargeFugacity
+  statements:
+    - source: "Theorem 1.1"
+      lean: LargeFugacity.largeFugacity
+      module: LargeFugacity.MainTheorems
+      status: proved
+    - source: "Theorem 1.2"
+      lean: LargeFugacity.decayOrder
+      module: LargeFugacity.MainTheorems
+      status: proved
+    - source: "Theorem 1.3"
+      lean: LargeFugacity.cubicEquivalence
+      module: LargeFugacity.MainTheorems
+      status: proved
+acknowledgements: Lean, Mathlib and the forest-correlations library.

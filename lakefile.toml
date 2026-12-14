@@ -1,0 +1,25 @@
+name = "largeFugacity"
+version = "0.1.0"
+defaultTargets = ["LargeFugacity"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "forestCorrelations"
+git = "https://github.com/igor-kortchemski/forest-correlations.git"
+rev = "44cb4121aca1031932982aed7d6b3426ac37c440"
+
+[[lean_lib]]
+name = "LargeFugacity"
+
+[[lean_lib]]
+name = "LargeFugacityChallenge"
+
+[[lean_lib]]
+name = "LargeFugacitySolution"

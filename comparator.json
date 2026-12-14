@@ -1,0 +1,16 @@
+{
+  "challenge_module": "LargeFugacityChallenge",
+  "solution_module": "LargeFugacitySolution",
+  "theorem_names": [
+    "LargeFugacity.largeFugacity",
+    "LargeFugacity.decayOrder",
+    "LargeFugacity.cubicEquivalence"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
