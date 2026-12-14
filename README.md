@@ -3,7 +3,7 @@
 Lean 4 and Mathlib formalization of the three main theorems, and the other
 numbered results, of the manuscript *Negative correlation at large fugacity in
 random spanning forests* (third revision, SHA-256
-`713f61f92d798dc04d75ac1c037f59da4111056c94523d4e38962f69ea0f0a1e`) by Igor
+`f5594197ef08c7679dae6813f29f41dd56960bcf8687f0622e05bc06601fdde6`) by Igor
 Kortchemski. Let G be a finite loopless multigraph whose parallel edges are
 distinguished, with positive edge weights w. At fugacity λ > 0, a spanning
 forest F (an acyclic set of edges, possibly empty) has probability
