@@ -32,6 +32,7 @@ project:
   responsible_maintainers: [Igor Kortchemski]
   license: Apache-2.0
 classification:
+  arxiv: [math.PR, math.CO]
   msc2020: ['05C05', '60C05', '82B20', '05C31']
 sources:
   - title: Negative correlation at large fugacity in random spanning forests
