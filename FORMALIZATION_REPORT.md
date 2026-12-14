@@ -198,13 +198,20 @@ Results:
   the three theorems, with the permitted axioms `propext`, `Classical.choice`
   and `Quot.sound`.
 - The declaration anchor check passes.
-- On a fresh clone with public dependencies, Comparator ran without its
+- On a fresh clone of commit `dfca7ab` with public dependencies (December
+  2026), the builds above passed and Comparator ran without its
   Bubblewrap sandbox and accepted the three theorems with Lean's default and
   paranoid kernels and NanoDa.
-- The GitHub CI (`.github/workflows/lean.yml`) passed at commit `3a049c9`:
-  the builds above and `lake comparator` in its Bubblewrap sandbox, accepted
-  by NanoDa and Lean's default kernel.
-- No Palomar preflight is recorded.
+- The GitHub CI (`.github/workflows/lean.yml`) passed at commit `3a049c9`
+  (December 2026): the builds above and `lake comparator` in its Bubblewrap
+  sandbox, accepted by NanoDa and Lean's default kernel.
+- The submitter's full Palomar preflight (pipeline commit `e54accd`, profile
+  `palomar-standard-v1`) passed at commit `5bd88c3` in December 2026: the
+  con-ron checker accepted 33,922 declarations, NanoDa accepted, Comparator
+  accepted the three theorems, with no warnings. It is distinct from
+  Palomar's own verification of a submitted commit.
+- The commits after `dfca7ab` change only `README.md`, this report,
+  `formalization.yaml` and `CITATION.cff`.
 - Finite arithmetic cross-checks of the layered-network formulas on 2 to 9
   vertices were run during development with exact enumeration; they are
   regression tests and not part of the proof.
@@ -230,6 +237,6 @@ Example 2.2 and Lemma 6.2 were audited by Claude Sonnet as steps of
 the three main proofs. Lemmas 6.1 and 6.3 and the identities (eq:grades),
 (eq:implication) and (eq:phi) were audited by Claude Sonnet, read back blind,
 reviewed blind by GPT-6.3 Astra, and approved by Igor Kortchemski on
-14 December 2026. Registration in a registry is not peer review. Nobody
+14 December 2026, after their proofs were complete. Registration in a registry is not peer review. Nobody
 has read the proofs line by line, and the manuscript itself has not been
 refereed.
